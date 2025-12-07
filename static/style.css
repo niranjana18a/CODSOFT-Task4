@@ -1,0 +1,20 @@
+body {
+    text-align: center;
+    background: #1e1e1e;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+canvas {
+    border: 3px solid white;
+    background: black;
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 15px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 6px;
+}
